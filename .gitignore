@@ -1,4 +1,4 @@
 target/
+*.war
 *.log
 *.class
-node_modules/
